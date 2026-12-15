@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lazy Character</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css?v=37">
+</head>
+<body>
+<nav class="bar">
+  <button class="brand" data-a="home">Lazy Character</button>
+  <label class="switch" id="switchWrap" hidden><span class="sr">Switch character</span><select id="switch"></select></label>
+  <span id="status" role="status"></span>
+  <button data-a="new">New character</button>
+</nav>
+<main id="app"></main>
+<footer class="legal">
+  <p>Compatible with fifth edition.</p>
+  <details><summary>Licenses and credits</summary>
+    <p>This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at <a href="https://dnd.wizards.com/resources/systems-reference-document" target="_blank" rel="noopener">https://dnd.wizards.com/resources/systems-reference-document</a>. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at <a href="https://creativecommons.org/licenses/by/4.0/legalcode" target="_blank" rel="noopener">https://creativecommons.org/licenses/by/4.0/legalcode</a>.</p>
+    <p>This work includes material from the System Reference Document 5.2 (“SRD 5.2”) by Wizards of the Coast LLC, available at <a href="https://www.dndbeyond.com/srd" target="_blank" rel="noopener">https://www.dndbeyond.com/srd</a>. The SRD 5.2 is licensed under the Creative Commons Attribution 4.0 International License, available at <a href="https://creativecommons.org/licenses/by/4.0/legalcode" target="_blank" rel="noopener">https://creativecommons.org/licenses/by/4.0/legalcode</a>.</p>
+    <p>The rules text was reformatted for this sheet, and some of it was shortened or corrected. The names, backstories, background features and short race trait summaries that “Generate character” fills in were written for this sheet and are not part of either document.</p>
+    <p>Structured rules data: 5e-database, MIT License. <a href="LICENSES.txt" target="_blank">Full license text</a></p>
+  </details>
+</footer>
+<aside id="tray" hidden aria-label="Dice"></aside>
+<div id="toast" role="status" hidden></div>
+<dialog id="dlg"></dialog>
+<input type="file" id="importFile" accept=".json,application/json" multiple hidden>
+<noscript>This character sheet needs JavaScript turned on.</noscript>
+<script src="rules.js?v=37"></script>
+<script src="options.js?v=37"></script>
+<script src="features.js?v=37"></script>
+<script src="spells.js?v=37"></script>
+<script src="generate.js?v=37"></script>
+<script src="app.js?v=37"></script>
+</body>
+</html>
